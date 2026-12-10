@@ -105,6 +105,18 @@ img{display:block;max-width:100%;height:auto}a{color:inherit}p,h1,h2,h3,figure{m
   .home-feature>div,.home-feature-reverse>div{grid-column:1;grid-row:1}
   .home-cards article{padding:17px}
 }
+
+.catalog-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+.catalog-home{grid-template-columns:repeat(3,minmax(0,1fr))}
+.catalog-grid article{min-width:0;border:1px solid var(--line);border-radius:7px;background:white;overflow:hidden}
+.catalog-grid .catalog-photo{background:#fff;border-bottom:1px solid var(--line)}
+.catalog-grid .catalog-photo img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:contain;padding:12px 12px 28px}
+.catalog-grid .card-body{padding:17px}
+.catalog-grid .catalog-credit{margin:0 0 7px;color:var(--muted);font-size:.8rem;font-weight:700}
+.catalog-grid h3{font-size:1.18rem}
+.catalog-grid .text-link{margin-top:12px;font-size:.9rem}
+@media(max-width:960px){.catalog-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.catalog-grid{grid-template-columns:minmax(0,1fr)}}
 </style></head>
 <body>
 <a class="skip" href="#conteudo">Ir para o conteúdo</a>
@@ -126,7 +138,59 @@ img{display:block;max-width:100%;height:auto}a{color:inherit}p,h1,h2,h3,figure{m
 <div><p class="eyebrow">Estrutura da oficina</p><h1 tabindex="-1">Equipamentos e bancadas</h1><p class="lead">Veja o que usamos para ler falhas, medir sinais elétricos e testar componentes diesel em condições controladas.</p>
 <div class="actions"><a class="action " href="https://wa.me/5531994677779?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20CT%20Eletr%C3%B4nica%20Diesel%20e%20gostaria%20de%20saber%20qual%20teste%20%C3%A9%20indicado%20para%20o%20meu%20ve%C3%ADculo%20ou%20pe%C3%A7a.">Consultar avaliação</a></div></div>
 <figure class="hero-frame"><button class="photo-open photo-bancada-modulos" type="button" aria-label="Ampliar foto: Bancada de diagnóstico eletrônico" data-photo-label="Bancada de diagnóstico eletrônico"><img src="assets/bancada-modulos.webp" alt="Bancada com módulos e instrumentos de diagnóstico" fetchpriority="high" width="652" height="780"><span class="photo-hint" aria-hidden="true">Ampliar foto</span></button><figcaption>Bancada eletrônica</figcaption></figure>
-</div></section><section class="section soft"><div class="wrap"><div class="section-head"><h2>Equipamentos e aplicações</h2></div><div class="equipment"><div class="grid cards"><article><button class="photo-open photo-scanner" type="button" aria-label="Ampliar foto: Scanner e software de diagnóstico" data-photo-label="Scanner e software de diagnóstico"><img src="assets/scanner.webp" alt="Notebook conectado ao diagnóstico do veículo" loading="lazy" width="501" height="626"><span class="photo-hint" aria-hidden="true">Ampliar foto</span></button><div class="card-body"><h3>Scanners diesel multimarcas</h3><p>Leitura de códigos, parâmetros ao vivo e testes ativos conforme a cobertura do veículo.</p></div></article><article><button class="photo-open photo-bancada-modulos" type="button" aria-label="Ampliar foto: Bancada de diagnóstico eletrônico" data-photo-label="Bancada de diagnóstico eletrônico"><img src="assets/bancada-modulos.webp" alt="Módulos eletrônicos e simuladores na bancada" loading="lazy" width="652" height="780"><span class="photo-hint" aria-hidden="true">Ampliar foto</span></button><div class="card-body"><h3>Bancada para módulos</h3><p>Alimentação e simulação em ambiente controlado para investigar comportamento e comunicação dos módulos.</p></div></article><article><button class="photo-open photo-bancada-arla" type="button" aria-label="Ampliar foto: Bancada de testes do sistema ARLA" data-photo-label="Bancada de testes do sistema ARLA"><img src="assets/bancada-arla.webp" alt="Estrutura de bancada para componentes ARLA" loading="lazy" width="652" height="765"><span class="photo-hint" aria-hidden="true">Ampliar foto</span></button><div class="card-body"><h3>Bancada para bomba e dosador ARLA</h3><p>Avaliação de pressão da bomba e funcionamento do dosador em aplicações compatíveis.</p></div></article><article><button class="photo-open photo-medicao" type="button" aria-label="Ampliar foto: Medição elétrica no veículo" data-photo-label="Medição elétrica no veículo"><img src="assets/medicao.webp" alt="Pontas de prova em uso no veículo" loading="lazy" width="652" height="765"><span class="photo-hint" aria-hidden="true">Ampliar foto</span></button><div class="card-body"><h3>Instrumentos de medição elétrica</h3><p>Medição de alimentação, aterramento, continuidade e sinais em chicotes e conectores.</p></div></article><article><button class="photo-open photo-simuladores" type="button" aria-label="Ampliar foto: Interfaces de diagnóstico diesel" data-photo-label="Interfaces de diagnóstico diesel"><img src="assets/simuladores.webp" alt="Maletas com interfaces de teste diesel" loading="lazy" width="760" height="477"><span class="photo-hint" aria-hidden="true">Ampliar foto</span></button><div class="card-body"><h3>Interfaces e simuladores</h3><p>Apoiam testes dirigidos de componentes e comunicação, de acordo com o sistema avaliado.</p></div></article><article><button class="photo-open photo-bomba" type="button" aria-label="Ampliar foto: Bomba do sistema ARLA" data-photo-label="Bomba do sistema ARLA"><img src="assets/bomba.webp" alt="Bomba ARLA sobre superfície de trabalho" loading="lazy" width="667" height="436"><span class="photo-hint" aria-hidden="true">Ampliar foto</span></button><div class="card-body"><h3>Adaptadores para componentes SCR</h3><p>A configuração da bancada é escolhida conforme o conector e a referência da peça.</p></div></article></div></div></div></section><section class="cta dark"><div class="wrap"><h2>Qual teste seu veículo precisa?</h2><div class="actions"><a class="action " href="https://wa.me/5531994677779?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20CT%20Eletr%C3%B4nica%20Diesel%20e%20gostaria%20de%20saber%20qual%20teste%20%C3%A9%20indicado%20para%20o%20meu%20ve%C3%ADculo%20ou%20pe%C3%A7a.">Conversar com a oficina</a><a class="action secondary" href="tel:+5531994677779">Ligar agora</a></div></div></section></div><div id="contato" class="main-page" data-title="Contato, endereço e agendamento | CT Eletrônica Diesel" data-whatsapp="https://wa.me/5531994677779?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20CT%20Eletr%C3%B4nica%20Diesel%20e%20gostaria%20de%20combinar%20um%20atendimento%20em%20Contagem."><section class="dark page-hero"><div class="wrap hero-grid">
+</div></section><section class="section" id="referencias-equipamentos">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Referências de equipamentos profissionais</h2>
+      <p class="lead">Fotos de catálogo da TEXA e da Chiptronic mostram exemplos de ferramentas para leitura de falhas, simulação de módulos e ensaios em bancada.</p>
+    </div>
+    <div class="grid catalog-grid"><article>
+      <button class="photo-open catalog-photo" type="button" aria-label="Ampliar foto de Navigator TXT Multihub 2 — foto de catálogo da TEXA" data-photo-label="Navigator TXT Multihub 2 — foto de catálogo da TEXA">
+        <img src="assets/equipamento-texa.webp" alt="Navigator TXT Multihub 2, da TEXA" loading="lazy" width="1050" height="1050">
+        <span class="photo-hint" aria-hidden="true">Ampliar foto</span>
+      </button>
+      <div class="card-body">
+        <p class="catalog-credit">Foto de catálogo · TEXA</p>
+        <h3>Navigator TXT Multihub 2</h3>
+        <p>Interface de diagnóstico para caminhões. Com software compatível, permite consultar falhas e acompanhar parâmetros do veículo.</p>
+        <a class="text-link" href="https://www.texausa.com/solutions/truck/" aria-label="Ficha técnica de Navigator TXT Multihub 2">Ficha do fabricante</a>
+      </div>
+    </article><article>
+      <button class="photo-open catalog-photo" type="button" aria-label="Ampliar foto de DieselDiag — foto de catálogo da Chiptronic" data-photo-label="DieselDiag — foto de catálogo da Chiptronic">
+        <img src="assets/equipamento-dieseldiag.webp" alt="DieselDiag, da Chiptronic" loading="lazy" width="750" height="464">
+        <span class="photo-hint" aria-hidden="true">Ampliar foto</span>
+      </button>
+      <div class="card-body">
+        <p class="catalog-credit">Foto de catálogo · Chiptronic</p>
+        <h3>DieselDiag</h3>
+        <p>Scanner diesel para leitura de falhas, acompanhamento de parâmetros e testes de atuadores, conforme o veículo.</p>
+        <a class="text-link" href="https://www.chiptronic.com.br/site/br/produto/dieseldiag" aria-label="Ficha técnica de DieselDiag">Ficha do fabricante</a>
+      </div>
+    </article><article>
+      <button class="photo-open catalog-photo" type="button" aria-label="Ampliar foto de ECU Test Diesel Pro — foto de catálogo da Chiptronic" data-photo-label="ECU Test Diesel Pro — foto de catálogo da Chiptronic">
+        <img src="assets/equipamento-ecu-diesel-pro.webp" alt="ECU Test Diesel Pro, da Chiptronic" loading="lazy" width="750" height="464">
+        <span class="photo-hint" aria-hidden="true">Ampliar foto</span>
+      </button>
+      <div class="card-body">
+        <p class="catalog-credit">Foto de catálogo · Chiptronic</p>
+        <h3>ECU Test Diesel Pro</h3>
+        <p>Simulador de bancada que reproduz sinais de sensores e atuadores para avaliar a resposta de módulos eletrônicos.</p>
+        <a class="text-link" href="https://chiptronic.com.br/site/br/produto/ecu-test-diesel-pro" aria-label="Ficha técnica de ECU Test Diesel Pro">Ficha do fabricante</a>
+      </div>
+    </article><article>
+      <button class="photo-open catalog-photo" type="button" aria-label="Ampliar foto de Resolve e SCR Test — foto de catálogo da Chiptronic" data-photo-label="Resolve e SCR Test — foto de catálogo da Chiptronic">
+        <img src="assets/equipamento-scr-test.webp" alt="Resolve e SCR Test, da Chiptronic" loading="lazy" width="750" height="464">
+        <span class="photo-hint" aria-hidden="true">Ampliar foto</span>
+      </button>
+      <div class="card-body">
+        <p class="catalog-credit">Foto de catálogo · Chiptronic</p>
+        <h3>Resolve e SCR Test</h3>
+        <p>Conjunto para avaliação em bancada de bombas e dosadores de ARLA 32, conforme a compatibilidade do componente.</p>
+        <a class="text-link" href="https://chiptronic.com.br/site/br/produto/resolve-eletronic-special-tool-e-scr-test" aria-label="Ficha técnica de Resolve e SCR Test">Ficha do fabricante</a>
+      </div>
+    </article></div>
+  </div>
+</section><section class="section soft"><div class="wrap"><div class="section-head"><h2>Estrutura da oficina</h2></div><div class="equipment"><div class="grid cards"><article><button class="photo-open photo-scanner" type="button" aria-label="Ampliar foto: Scanner e software de diagnóstico" data-photo-label="Scanner e software de diagnóstico"><img src="assets/scanner.webp" alt="Notebook conectado ao diagnóstico do veículo" loading="lazy" width="501" height="626"><span class="photo-hint" aria-hidden="true">Ampliar foto</span></button><div class="card-body"><h3>Scanners diesel multimarcas</h3><p>Leitura de códigos, parâmetros ao vivo e testes ativos conforme a cobertura do veículo.</p></div></article><article><button class="photo-open photo-bancada-modulos" type="button" aria-label="Ampliar foto: Bancada de diagnóstico eletrônico" data-photo-label="Bancada de diagnóstico eletrônico"><img src="assets/bancada-modulos.webp" alt="Módulos eletrônicos e simuladores na bancada" loading="lazy" width="652" height="780"><span class="photo-hint" aria-hidden="true">Ampliar foto</span></button><div class="card-body"><h3>Bancada para módulos</h3><p>Alimentação e simulação em ambiente controlado para investigar comportamento e comunicação dos módulos.</p></div></article><article><button class="photo-open photo-bancada-arla" type="button" aria-label="Ampliar foto: Bancada de testes do sistema ARLA" data-photo-label="Bancada de testes do sistema ARLA"><img src="assets/bancada-arla.webp" alt="Estrutura de bancada para componentes ARLA" loading="lazy" width="652" height="765"><span class="photo-hint" aria-hidden="true">Ampliar foto</span></button><div class="card-body"><h3>Bancada para bomba e dosador ARLA</h3><p>Avaliação de pressão da bomba e funcionamento do dosador em aplicações compatíveis.</p></div></article><article><button class="photo-open photo-medicao" type="button" aria-label="Ampliar foto: Medição elétrica no veículo" data-photo-label="Medição elétrica no veículo"><img src="assets/medicao.webp" alt="Pontas de prova em uso no veículo" loading="lazy" width="652" height="765"><span class="photo-hint" aria-hidden="true">Ampliar foto</span></button><div class="card-body"><h3>Instrumentos de medição elétrica</h3><p>Medição de alimentação, aterramento, continuidade e sinais em chicotes e conectores.</p></div></article><article><button class="photo-open photo-simuladores" type="button" aria-label="Ampliar foto: Interfaces de diagnóstico diesel" data-photo-label="Interfaces de diagnóstico diesel"><img src="assets/simuladores.webp" alt="Maletas com interfaces de teste diesel" loading="lazy" width="760" height="477"><span class="photo-hint" aria-hidden="true">Ampliar foto</span></button><div class="card-body"><h3>Interfaces e simuladores</h3><p>Apoiam testes dirigidos de componentes e comunicação, de acordo com o sistema avaliado.</p></div></article><article><button class="photo-open photo-bomba" type="button" aria-label="Ampliar foto: Bomba do sistema ARLA" data-photo-label="Bomba do sistema ARLA"><img src="assets/bomba.webp" alt="Bomba ARLA sobre superfície de trabalho" loading="lazy" width="667" height="436"><span class="photo-hint" aria-hidden="true">Ampliar foto</span></button><div class="card-body"><h3>Adaptadores para componentes SCR</h3><p>A configuração da bancada é escolhida conforme o conector e a referência da peça.</p></div></article></div></div></div></section><section class="cta dark"><div class="wrap"><h2>Qual teste seu veículo precisa?</h2><div class="actions"><a class="action " href="https://wa.me/5531994677779?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20CT%20Eletr%C3%B4nica%20Diesel%20e%20gostaria%20de%20saber%20qual%20teste%20%C3%A9%20indicado%20para%20o%20meu%20ve%C3%ADculo%20ou%20pe%C3%A7a.">Conversar com a oficina</a><a class="action secondary" href="tel:+5531994677779">Ligar agora</a></div></div></section></div><div id="contato" class="main-page" data-title="Contato, endereço e agendamento | CT Eletrônica Diesel" data-whatsapp="https://wa.me/5531994677779?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20CT%20Eletr%C3%B4nica%20Diesel%20e%20gostaria%20de%20combinar%20um%20atendimento%20em%20Contagem."><section class="dark page-hero"><div class="wrap hero-grid">
 <div><p class="eyebrow">Atendimento em Contagem e região</p><h1 tabindex="-1">Fale com a CT Eletrônica Diesel</h1><p class="lead">Para agilizar o atendimento, envie marca, modelo, ano e o sintoma. Para teste de bomba, inclua também uma foto da identificação da peça.</p>
 <div class="actions"><a class="action " href="https://wa.me/5531994677779?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20CT%20Eletr%C3%B4nica%20Diesel%20e%20gostaria%20de%20combinar%20um%20atendimento%20em%20Contagem.">Abrir WhatsApp</a><a class="action secondary" href="tel:+5531994677779">Ligar para a oficina</a></div></div>
 <figure class="hero-frame"><button class="photo-open photo-bancada-modulos" type="button" aria-label="Ampliar foto: Bancada de diagnóstico eletrônico" data-photo-label="Bancada de diagnóstico eletrônico"><img src="assets/bancada-modulos.webp" alt="Bancada da oficina oficina com painel de instrumentos" fetchpriority="high" width="652" height="780"><span class="photo-hint" aria-hidden="true">Ampliar foto</span></button><figcaption>Bancada de diagnóstico eletrônico · Contagem</figcaption></figure>
@@ -191,19 +255,49 @@ img{display:block;max-width:100%;height:auto}a{color:inherit}p,h1,h2,h3,figure{m
   <aside class="home-note"><h3>O que você recebe</h3><p>Laudo com falhas registradas, fotos e medições conforme a avaliação. Se houver serviço a executar, a equipe apresenta o pré-orçamento para aprovação.</p></aside>
   <a class="text-link" href="#diagnostico">Conhecer o diagnóstico no veículo</a></div>
   <ol class="flow" role="list"><li><span class="step-number" aria-hidden="true">1</span><h3>Triagem do veículo</h3><p>Registramos marca, modelo, ano, condições da falha e reparos já feitos.</p></li><li><span class="step-number" aria-hidden="true">2</span><h3>Leitura eletrônica</h3><p>Conferimos códigos ativos e históricos, parâmetros ao vivo e a comunicação entre as centrais acessíveis.</p></li><li><span class="step-number" aria-hidden="true">3</span><h3>Testes no veículo e na bancada</h3><p>Medimos os circuitos e testamos sensores, atuadores ou unidades em bancada quando necessário.</p></li><li><span class="step-number" aria-hidden="true">4</span><h3>Laudo e aprovação</h3><p>A equipe reúne as evidências, explica o que foi constatado e indica as opções de correção.</p></li><li><span class="step-number" aria-hidden="true">5</span><h3>Validação após o serviço</h3><p>Com o serviço aprovado e concluído, repetimos os testes necessários para conferir o funcionamento.</p></li></ol>
-</div></section><section id="home-equipamentos" class="section home-block soft"><div class="wrap"><div class="section-head"><h2>Equipamentos usados na oficina</h2><p class="lead">Além dos scanners, usamos simuladores e adaptadores para testar módulos e componentes de emissões em condições controladas.</p></div><div class="grid home-gallery"><article><figure class="hero-frame">
-      <button class="photo-open photo-scanner" type="button" aria-label="Ampliar foto: Notebook com o software de diagnóstico" data-photo-label="Notebook com o software de diagnóstico">
-      <img src="assets/scanner.webp" alt="Notebook com o software de diagnóstico" loading="lazy"><span class="photo-hint" aria-hidden="true">Ampliar foto</span></button>
-      <figcaption>Scanners e interfaces multimarcas</figcaption>
-    </figure><p>Leitura de falhas e parâmetros, funções de teste e acesso às centrais conforme o veículo.</p></article><article><figure class="hero-frame">
-      <button class="photo-open photo-bomba" type="button" aria-label="Ampliar foto: Bomba de ARLA 32 em bancada" data-photo-label="Bomba de ARLA 32 em bancada">
-      <img src="assets/bomba.webp" alt="Bomba de ARLA 32 em bancada" loading="lazy"><span class="photo-hint" aria-hidden="true">Ampliar foto</span></button>
-      <figcaption>Bancada de bomba e dosador</figcaption>
-    </figure><p>Verificação de pressão e acionamento, com ensaio de dosagem quando aplicável.</p></article><article><figure class="hero-frame">
-      <button class="photo-open photo-medicao" type="button" aria-label="Ampliar foto: Medição elétrica no veículo" data-photo-label="Medição elétrica no veículo">
-      <img src="assets/medicao.webp" alt="Medição elétrica no veículo" loading="lazy"><span class="photo-hint" aria-hidden="true">Ampliar foto</span></button>
-      <figcaption>Instrumentos de medição</figcaption>
-    </figure><p>Medições de tensão, continuidade, aterramento e sinais para confirmar falhas nos circuitos.</p></article></div><a class="text-link" href="#equipamentos">Ver todos os equipamentos e bancadas</a></div></section><section id="home-veiculos" class="section home-block "><div class="wrap"><div class="section-head"><h2>Quais veículos atendemos</h2><p class="lead">Atendimento em Contagem para caminhoneiros, transportadoras e oficinas de Belo Horizonte, Betim e região. O foco é a eletrônica diesel Euro 5 e Euro 6. A cobertura depende do modelo, do ano e do sistema.</p></div><div class="grid home-cards "><article><h3>Caminhões e cavalos mecânicos</h3><p>Volvo, Scania, Mercedes-Benz, DAF, Iveco e Volkswagen/MAN. Envie os dados do veículo para a equipe confirmar a aplicação.</p></article><article><h3>Vans e utilitários diesel</h3><p>Iveco Daily, Mercedes-Benz Sprinter, Fiat Ducato e Renault Master.</p></article><article><h3>Picapes diesel</h3><p>Toyota Hilux, Chevrolet S10, Ford Ranger, Volkswagen Amarok, Nissan Frontier e Mitsubishi L200.</p></article></div></div></section><section id="home-frotas" class="section dark home-block"><div class="wrap home-feature home-feature-reverse">
+</div></section><section id="home-equipamentos" class="section home-block soft">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Equipamentos de diagnóstico diesel</h2>
+      <p class="lead">Conheça três equipamentos profissionais e entenda o que cada um avalia no caminhão ou na bancada. As imagens são dos catálogos dos fabricantes.</p>
+    </div>
+    <div class="grid catalog-grid catalog-home"><article>
+      <button class="photo-open catalog-photo" type="button" aria-label="Ampliar foto de Navigator TXT Multihub 2 — foto de catálogo da TEXA" data-photo-label="Navigator TXT Multihub 2 — foto de catálogo da TEXA">
+        <img src="assets/equipamento-texa.webp" alt="Navigator TXT Multihub 2, da TEXA" loading="lazy" width="1050" height="1050">
+        <span class="photo-hint" aria-hidden="true">Ampliar foto</span>
+      </button>
+      <div class="card-body">
+        <p class="catalog-credit">Foto de catálogo · TEXA</p>
+        <h3>Navigator TXT Multihub 2</h3>
+        <p>Interface de diagnóstico para caminhões. Com software compatível, permite consultar falhas e acompanhar parâmetros do veículo.</p>
+        <a class="text-link" href="https://www.texausa.com/solutions/truck/" aria-label="Ficha técnica de Navigator TXT Multihub 2">Ficha do fabricante</a>
+      </div>
+    </article><article>
+      <button class="photo-open catalog-photo" type="button" aria-label="Ampliar foto de ECU Test Diesel Pro — foto de catálogo da Chiptronic" data-photo-label="ECU Test Diesel Pro — foto de catálogo da Chiptronic">
+        <img src="assets/equipamento-ecu-diesel-pro.webp" alt="ECU Test Diesel Pro, da Chiptronic" loading="lazy" width="750" height="464">
+        <span class="photo-hint" aria-hidden="true">Ampliar foto</span>
+      </button>
+      <div class="card-body">
+        <p class="catalog-credit">Foto de catálogo · Chiptronic</p>
+        <h3>ECU Test Diesel Pro</h3>
+        <p>Simulador de bancada que reproduz sinais de sensores e atuadores para avaliar a resposta de módulos eletrônicos.</p>
+        <a class="text-link" href="https://chiptronic.com.br/site/br/produto/ecu-test-diesel-pro" aria-label="Ficha técnica de ECU Test Diesel Pro">Ficha do fabricante</a>
+      </div>
+    </article><article>
+      <button class="photo-open catalog-photo" type="button" aria-label="Ampliar foto de Resolve e SCR Test — foto de catálogo da Chiptronic" data-photo-label="Resolve e SCR Test — foto de catálogo da Chiptronic">
+        <img src="assets/equipamento-scr-test.webp" alt="Resolve e SCR Test, da Chiptronic" loading="lazy" width="750" height="464">
+        <span class="photo-hint" aria-hidden="true">Ampliar foto</span>
+      </button>
+      <div class="card-body">
+        <p class="catalog-credit">Foto de catálogo · Chiptronic</p>
+        <h3>Resolve e SCR Test</h3>
+        <p>Conjunto para avaliação em bancada de bombas e dosadores de ARLA 32, conforme a compatibilidade do componente.</p>
+        <a class="text-link" href="https://chiptronic.com.br/site/br/produto/resolve-eletronic-special-tool-e-scr-test" aria-label="Ficha técnica de Resolve e SCR Test">Ficha do fabricante</a>
+      </div>
+    </article></div>
+    <a class="text-link" href="#equipamentos">Ver todos os modelos e fotos da oficina</a>
+  </div>
+</section><section id="home-veiculos" class="section home-block "><div class="wrap"><div class="section-head"><h2>Quais veículos atendemos</h2><p class="lead">Atendimento em Contagem para caminhoneiros, transportadoras e oficinas de Belo Horizonte, Betim e região. O foco é a eletrônica diesel Euro 5 e Euro 6. A cobertura depende do modelo, do ano e do sistema.</p></div><div class="grid home-cards "><article><h3>Caminhões e cavalos mecânicos</h3><p>Volvo, Scania, Mercedes-Benz, DAF, Iveco e Volkswagen/MAN. Envie os dados do veículo para a equipe confirmar a aplicação.</p></article><article><h3>Vans e utilitários diesel</h3><p>Iveco Daily, Mercedes-Benz Sprinter, Fiat Ducato e Renault Master.</p></article><article><h3>Picapes diesel</h3><p>Toyota Hilux, Chevrolet S10, Ford Ranger, Volkswagen Amarok, Nissan Frontier e Mitsubishi L200.</p></article></div></div></section><section id="home-frotas" class="section dark home-block"><div class="wrap home-feature home-feature-reverse">
   <figure class="hero-frame">
       <button class="photo-open photo-caminhoes-frota" type="button" aria-label="Ampliar foto: Caminhões de uma frota em pátio, imagem ilustrativa" data-photo-label="Caminhões de uma frota em pátio, imagem ilustrativa">
       <img src="assets/caminhoes-frota.webp" alt="Caminhões de uma frota em pátio, imagem ilustrativa" loading="lazy"><span class="photo-hint" aria-hidden="true">Ampliar foto</span></button>
